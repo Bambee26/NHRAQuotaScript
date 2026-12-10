@@ -3,39 +3,39 @@
     {
       "classes": [
         {
-          "entries": 6,
+          "entries": 10,
           "name": "Super Stock",
-          "percent_full": "8.6%",
+          "percent_full": "14.3%",
           "quota": 70
         },
         {
-          "entries": 14,
+          "entries": 16,
           "name": "Stock Eliminator",
-          "percent_full": "20.0%",
+          "percent_full": "22.9%",
           "quota": 70
         },
         {
-          "entries": 45,
+          "entries": 46,
           "name": "Super Comp",
-          "percent_full": "64.3%",
+          "percent_full": "65.7%",
           "quota": 70
         },
         {
-          "entries": 40,
+          "entries": 44,
           "name": "Super Gas",
-          "percent_full": "57.1%",
+          "percent_full": "62.9%",
           "quota": 70
         },
         {
-          "entries": 2,
+          "entries": 3,
           "name": "Top Sportsman",
-          "percent_full": "5.6%",
+          "percent_full": "8.3%",
           "quota": 36
         },
         {
-          "entries": 8,
+          "entries": 9,
           "name": "Top Dragster",
-          "percent_full": "22.2%",
+          "percent_full": "25.0%",
           "quota": 36
         }
       ],
@@ -46,6 +46,6 @@
       "name": "Lucas Oil NHRA Winternationals"
     }
   ],
-  "generated_epoch": 1796873348,
-  "last_checked": "2026-12-10T03:29:08.559813Z"
+  "generated_epoch": 1796928293,
+  "last_checked": "2026-12-10T18:44:53.212378Z"
 }
