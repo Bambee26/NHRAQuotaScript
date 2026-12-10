@@ -1,5 +1,51 @@
 {
-  "events": [],
-  "generated_epoch": 1796819400,
-  "last_checked": "2026-12-09T12:30:00.234333Z"
+  "events": [
+    {
+      "classes": [
+        {
+          "entries": 6,
+          "name": "Super Stock",
+          "percent_full": "8.6%",
+          "quota": 70
+        },
+        {
+          "entries": 14,
+          "name": "Stock Eliminator",
+          "percent_full": "20.0%",
+          "quota": 70
+        },
+        {
+          "entries": 45,
+          "name": "Super Comp",
+          "percent_full": "64.3%",
+          "quota": 70
+        },
+        {
+          "entries": 40,
+          "name": "Super Gas",
+          "percent_full": "57.1%",
+          "quota": 70
+        },
+        {
+          "entries": 2,
+          "name": "Top Sportsman",
+          "percent_full": "5.6%",
+          "quota": 36
+        },
+        {
+          "entries": 8,
+          "name": "Top Dragster",
+          "percent_full": "22.2%",
+          "quota": 36
+        }
+      ],
+      "date": "02/18/2027",
+      "has_data": true,
+      "id": "2027PC1",
+      "location": "Pomona CA",
+      "name": "Lucas Oil NHRA Winternationals"
+    }
+  ],
+  "generated_epoch": 1796873348,
+  "last_checked": "2026-12-10T03:29:08.559813Z"
 }
