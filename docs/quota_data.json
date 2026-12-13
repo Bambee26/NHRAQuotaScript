@@ -15,9 +15,9 @@
           "quota": 70
         },
         {
-          "entries": 50,
+          "entries": 51,
           "name": "Super Comp",
-          "percent_full": "71.4%",
+          "percent_full": "72.9%",
           "quota": 70
         },
         {
@@ -46,6 +46,6 @@
       "name": "Lucas Oil NHRA Winternationals"
     }
   ],
-  "generated_epoch": 1797095955,
-  "last_checked": "2026-12-12T17:19:15.970821Z"
+  "generated_epoch": 1797144825,
+  "last_checked": "2026-12-13T06:53:45.509640Z"
 }
