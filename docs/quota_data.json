@@ -3,27 +3,27 @@
     {
       "classes": [
         {
-          "entries": 11,
+          "entries": 13,
           "name": "Super Stock",
-          "percent_full": "15.7%",
+          "percent_full": "18.6%",
           "quota": 70
         },
         {
-          "entries": 18,
+          "entries": 21,
           "name": "Stock Eliminator",
-          "percent_full": "25.7%",
+          "percent_full": "30.0%",
           "quota": 70
         },
         {
-          "entries": 58,
+          "entries": 60,
           "name": "Super Comp",
-          "percent_full": "82.9%",
+          "percent_full": "85.7%",
           "quota": 70
         },
         {
-          "entries": 54,
+          "entries": 57,
           "name": "Super Gas",
-          "percent_full": "77.1%",
+          "percent_full": "81.4%",
           "quota": 70
         },
         {
@@ -54,21 +54,21 @@
           "quota": 65
         },
         {
-          "entries": 7,
+          "entries": 9,
           "name": "Stock Eliminator",
-          "percent_full": "10.8%",
+          "percent_full": "13.8%",
           "quota": 65
         },
         {
-          "entries": 31,
+          "entries": 43,
           "name": "Super Comp",
-          "percent_full": "47.7%",
+          "percent_full": "66.2%",
           "quota": 65
         },
         {
-          "entries": 15,
+          "entries": 23,
           "name": "Super Gas",
-          "percent_full": "23.1%",
+          "percent_full": "35.4%",
           "quota": 65
         },
         {
@@ -78,9 +78,9 @@
           "quota": 36
         },
         {
-          "entries": 4,
+          "entries": 6,
           "name": "Top Dragster",
-          "percent_full": "11.1%",
+          "percent_full": "16.7%",
           "quota": 36
         }
       ],
@@ -91,6 +91,6 @@
       "name": "FMP NHRA Arizona Nationals"
     }
   ],
-  "generated_epoch": 1797459046,
-  "last_checked": "2026-12-16T22:10:46.534182Z"
+  "generated_epoch": 1797474044,
+  "last_checked": "2026-12-17T02:20:44.339366Z"
 }
