@@ -21,9 +21,9 @@
           "quota": 70
         },
         {
-          "entries": 58,
+          "entries": 60,
           "name": "Super Gas",
-          "percent_full": "82.9%",
+          "percent_full": "85.7%",
           "quota": 70
         },
         {
@@ -54,9 +54,9 @@
           "quota": 65
         },
         {
-          "entries": 11,
+          "entries": 12,
           "name": "Stock Eliminator",
-          "percent_full": "16.9%",
+          "percent_full": "18.5%",
           "quota": 65
         },
         {
@@ -66,9 +66,9 @@
           "quota": 65
         },
         {
-          "entries": 25,
+          "entries": 28,
           "name": "Super Gas",
-          "percent_full": "38.5%",
+          "percent_full": "43.1%",
           "quota": 65
         },
         {
@@ -91,6 +91,6 @@
       "name": "FMP NHRA Arizona Nationals"
     }
   ],
-  "generated_epoch": 1797496606,
-  "last_checked": "2026-12-17T08:36:46.696758Z"
+  "generated_epoch": 1797520857,
+  "last_checked": "2026-12-17T15:20:57.703499Z"
 }
