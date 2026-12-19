@@ -9,9 +9,9 @@
           "quota": 70
         },
         {
-          "entries": 23,
+          "entries": 24,
           "name": "Stock Eliminator",
-          "percent_full": "32.9%",
+          "percent_full": "34.3%",
           "quota": 70
         },
         {
@@ -54,9 +54,9 @@
           "quota": 65
         },
         {
-          "entries": 14,
+          "entries": 15,
           "name": "Stock Eliminator",
-          "percent_full": "21.5%",
+          "percent_full": "23.1%",
           "quota": 65
         },
         {
@@ -91,6 +91,6 @@
       "name": "FMP NHRA Arizona Nationals"
     }
   ],
-  "generated_epoch": 1797685825,
-  "last_checked": "2026-12-19T13:10:25.773520Z"
+  "generated_epoch": 1797701778,
+  "last_checked": "2026-12-19T17:36:18.796586Z"
 }
