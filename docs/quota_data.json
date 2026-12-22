@@ -15,9 +15,9 @@
           "quota": 70
         },
         {
-          "entries": 61,
+          "entries": 62,
           "name": "Super Comp",
-          "percent_full": "87.1%",
+          "percent_full": "88.6%",
           "quota": 70
         },
         {
@@ -91,6 +91,6 @@
       "name": "FMP NHRA Arizona Nationals"
     }
   ],
-  "generated_epoch": 1797959736,
-  "last_checked": "2026-12-22T17:15:36.111040Z"
+  "generated_epoch": 1797976824,
+  "last_checked": "2026-12-22T22:00:24.275637Z"
 }
