@@ -9,15 +9,15 @@
           "quota": 70
         },
         {
-          "entries": 25,
+          "entries": 27,
           "name": "Stock Eliminator",
-          "percent_full": "35.7%",
+          "percent_full": "38.6%",
           "quota": 70
         },
         {
-          "entries": 62,
+          "entries": 64,
           "name": "Super Comp",
-          "percent_full": "88.6%",
+          "percent_full": "91.4%",
           "quota": 70
         },
         {
@@ -48,27 +48,27 @@
     {
       "classes": [
         {
-          "entries": 3,
+          "entries": 4,
           "name": "Super Stock",
-          "percent_full": "4.6%",
+          "percent_full": "6.2%",
           "quota": 65
         },
         {
-          "entries": 16,
+          "entries": 17,
           "name": "Stock Eliminator",
-          "percent_full": "24.6%",
+          "percent_full": "26.2%",
           "quota": 65
         },
         {
-          "entries": 52,
+          "entries": 54,
           "name": "Super Comp",
-          "percent_full": "80.0%",
+          "percent_full": "83.1%",
           "quota": 65
         },
         {
-          "entries": 34,
+          "entries": 35,
           "name": "Super Gas",
-          "percent_full": "52.3%",
+          "percent_full": "53.8%",
           "quota": 65
         },
         {
@@ -91,6 +91,6 @@
       "name": "FMP NHRA Arizona Nationals"
     }
   ],
-  "generated_epoch": 1798041508,
-  "last_checked": "2026-12-23T15:58:28.297917Z"
+  "generated_epoch": 1798059938,
+  "last_checked": "2026-12-23T21:05:38.178978Z"
 }
