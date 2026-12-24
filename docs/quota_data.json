@@ -3,15 +3,15 @@
     {
       "classes": [
         {
-          "entries": 16,
+          "entries": 17,
           "name": "Super Stock",
-          "percent_full": "22.9%",
+          "percent_full": "24.3%",
           "quota": 70
         },
         {
-          "entries": 27,
+          "entries": 28,
           "name": "Stock Eliminator",
-          "percent_full": "38.6%",
+          "percent_full": "40.0%",
           "quota": 70
         },
         {
@@ -91,6 +91,6 @@
       "name": "FMP NHRA Arizona Nationals"
     }
   ],
-  "generated_epoch": 1798124480,
-  "last_checked": "2026-12-24T15:01:20.120394Z"
+  "generated_epoch": 1798144270,
+  "last_checked": "2026-12-24T20:31:10.426709Z"
 }
