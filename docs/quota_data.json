@@ -15,9 +15,9 @@
           "quota": 70
         },
         {
-          "entries": 64,
+          "entries": 65,
           "name": "Super Comp",
-          "percent_full": "91.4%",
+          "percent_full": "92.9%",
           "quota": 70
         },
         {
@@ -33,9 +33,9 @@
           "quota": 36
         },
         {
-          "entries": 10,
+          "entries": 11,
           "name": "Top Dragster",
-          "percent_full": "27.8%",
+          "percent_full": "30.6%",
           "quota": 36
         }
       ],
@@ -60,9 +60,9 @@
           "quota": 65
         },
         {
-          "entries": 54,
+          "entries": 55,
           "name": "Super Comp",
-          "percent_full": "83.1%",
+          "percent_full": "84.6%",
           "quota": 65
         },
         {
@@ -78,9 +78,9 @@
           "quota": 36
         },
         {
-          "entries": 9,
+          "entries": 10,
           "name": "Top Dragster",
-          "percent_full": "25.0%",
+          "percent_full": "27.8%",
           "quota": 36
         }
       ],
@@ -91,6 +91,6 @@
       "name": "FMP NHRA Arizona Nationals"
     }
   ],
-  "generated_epoch": 1798181656,
-  "last_checked": "2026-12-25T06:54:16.498794Z"
+  "generated_epoch": 1798208552,
+  "last_checked": "2026-12-25T14:22:32.154466Z"
 }
