@@ -3,21 +3,21 @@
     {
       "classes": [
         {
-          "entries": 19,
+          "entries": 20,
           "name": "Super Stock",
-          "percent_full": "27.1%",
+          "percent_full": "28.6%",
           "quota": 70
         },
         {
-          "entries": 30,
+          "entries": 31,
           "name": "Stock Eliminator",
-          "percent_full": "42.9%",
+          "percent_full": "44.3%",
           "quota": 70
         },
         {
-          "entries": 68,
+          "entries": 69,
           "name": "Super Comp",
-          "percent_full": "97.1%",
+          "percent_full": "98.6%",
           "quota": 70
         },
         {
@@ -60,15 +60,15 @@
           "quota": 65
         },
         {
-          "entries": 57,
+          "entries": 59,
           "name": "Super Comp",
-          "percent_full": "87.7%",
+          "percent_full": "90.8%",
           "quota": 65
         },
         {
-          "entries": 41,
+          "entries": 42,
           "name": "Super Gas",
-          "percent_full": "63.1%",
+          "percent_full": "64.6%",
           "quota": 65
         },
         {
@@ -78,9 +78,9 @@
           "quota": 36
         },
         {
-          "entries": 10,
+          "entries": 11,
           "name": "Top Dragster",
-          "percent_full": "27.8%",
+          "percent_full": "30.6%",
           "quota": 36
         }
       ],
@@ -91,6 +91,6 @@
       "name": "FMP NHRA Arizona Nationals"
     }
   ],
-  "generated_epoch": 1798624709,
-  "last_checked": "2026-12-30T09:58:29.829815Z"
+  "generated_epoch": 1798651675,
+  "last_checked": "2026-12-30T17:27:55.618694Z"
 }
